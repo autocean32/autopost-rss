@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>即時公告 RSS 訂閱池</title>
+    <link>https://autocean32.github.io/autopost-rss/</link>
+    <description>待轉錄至正式公告區之最新文章訂閱池</description>
+    <language>zh-tw</language>
+    <lastBuildDate>Fri, 18 Dec 2026 07:38:00 +0000</lastBuildDate>
+    <item>
+      <title>【測試】RSS 連線測試文章 01</title>
+      <link>https://komec.km.edu.tw/</link>
+      <guid isPermaLink="false">test-20261218-01</guid>
+      <pubDate>Fri, 18 Dec 2026 07:38:00 +0000</pubDate>
+      <description><![CDATA[<p>這是一篇用來驗證校網主機是否能成功讀取 GitHub Pages HTTPS RSS 的測試文章。</p>]]></description>
+    </item>
+  </channel>
+</rss>
